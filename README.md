@@ -9,7 +9,6 @@ We build platforms that reduce an unknown target to an executable attack chain, 
 | Tool | Description | Status |
 |---|---|---|
 | **[cobaltosec-htb-framework](https://github.com/CobaltoSec/cobaltosec-htb-framework)** | AI-native HTB engagement framework (Kestrel) — intel-first orchestration, blind fingerprinting, cross-session resume | Soon |
-| **[bb-recon](https://github.com/nicoPadi1002/bb-recon)** | Scope-aware bug bounty recon wrapper — subfinder + httpx + nuclei with automatic out-of-scope filtering | v0.1.0 |
 
 ## Approach
 
