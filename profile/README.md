@@ -9,6 +9,7 @@ We build offensive security tools for the MCP/LLM ecosystem and run responsible 
 | Tool | Description | Install |
 |------|-------------|---------|
 | [**Corvus**](https://github.com/CobaltoSec/corvus) | OWASP MCP Top 10 scanner | `pip install cobaltosec-corvus` |
+| [**Condor**](https://github.com/CobaltoSec/condor) | Agentic AI security scanner — OWASP ASI Top 10 | `pip install cobaltosec-condor` |
 | [**llamascope-mcp**](https://github.com/CobaltoSec/llamascope-mcp) | AI infrastructure auditing (Ollama / Gradio / vLLM) | `pip install llamascope-mcp` |
 | [**Merlin**](https://github.com/CobaltoSec/merlin) | LLM attack surface framework — OWASP LLM Top 10 | `pip install cobaltosec-merlin` |
 | [**Kestrel**](https://github.com/CobaltoSec/kestrel) | HTB MCP pentest framework — 74 tools, 441 tests | open source |
