@@ -25,8 +25,8 @@ The standard toolchain runs blind. We add an intelligence layer first:
 
 ## Responsible Disclosure
 
-50 security advisories filed — 3 published, 47 in active coordinated 90-day disclosure window.  
-Published: [GHSA-43j9](https://github.com/advisories/GHSA-43j9-hmpq-cgv7) · [GHSA-hv3x](https://github.com/advisories/GHSA-hv3x-m9fv-4vhf) · [GHSA-3f55](https://github.com/advisories/GHSA-3f55-7x3v-4g78)
+50 security advisories filed — 7 published, 43 in active coordinated 90-day disclosure window.  
+Published: [GHSA-43j9](https://github.com/advisories/GHSA-43j9-hmpq-cgv7) · [GHSA-hv3x](https://github.com/advisories/GHSA-hv3x-m9fv-4vhf) · [GHSA-3f55](https://github.com/advisories/GHSA-3f55-qgq4-f88c) · [GHSA-jgxf](https://github.com/advisories/GHSA-jgxf-j67w-w284) · [GHSA-32vx](https://github.com/advisories/GHSA-32vx-mq6h-p8f3) · [GHSA-wx78](https://github.com/advisories/GHSA-wx78-8jx3-wcv9) · [GHSA-prc4](https://github.com/advisories/GHSA-prc4-649r-564g)
 
 ## Stack
 
